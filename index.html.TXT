@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Product Showcase</title>
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+    <!-- Header Section -->
+    <header>
+        <div class="logo">
+            <h1>Your Store</h1>
+        </div>
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="product-list.html">Products</a></li>
+                <li><a href="about-us.html">About</a></li>
+                <li><a href="cart.html">Cart</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Hero Section (Big Banner for promotions) -->
+    <section class="hero">
+        <div class="hero-text">
+            <h2>Welcome to Your Store</h2>
+            <p>Find the best products at great prices</p>
+            <a href="product-list.html" class="cta-btn">Shop Now</a>
+        </div>
+    </section>
+
+    <!-- Featured Categories -->
+    <section class="categories">
+        <div class="category">
+            <h3>Electronics</h3>
+            <img src="assets/images/electronics.jpg" alt="Electronics">
+            <a href="product-list.html?category=electronics" class="view-btn">View Products</a>
+        </div>
+        <div class="category">
+            <h3>Fashion</h3>
+            <img src="assets/images/fashion.jpg" alt="Fashion">
+            <a href="product-list.html?category=fashion" class="view-btn">View Products</a>
+        </div>
+        <!-- Add more categories as needed -->
+    </section>
+
+    <!-- Featured Products -->
+    <section class="featured-products">
+        <h2>Featured Products</h2>
+        <div class="products-grid">
+            <div class="product-card">
+                <img src="assets/images/product1.jpg" alt="Product 1">
+                <h3>Product 1</h3>
+                <p>$100</p>
+                <a href="product-detail.html?id=1" class="view-details">View Details</a>
+            </div>
+            <div class="product-card">
+                <img src="assets/images/product2.jpg" alt="Product 2">
+                <h3>Product 2</h3>
+                <p>$150</p>
+                <a href="product-detail.html?id=2" class="view-details">View Details</a>
+            </div>
+            <!-- Add more product cards as needed -->
+        </div>
+    </section>
+
+    <!-- Footer Section -->
+    <footer>
+        <p>&copy; 2026 Your Store. All rights reserved.</p>
+    </footer>
+
+    <script src="assets/js/script.js"></script>
+</body>
+</html>

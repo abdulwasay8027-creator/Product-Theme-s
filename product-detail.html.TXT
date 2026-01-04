@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Product Detail</title>
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+    <header>
+        <!-- Include Header -->
+    </header>
+
+    <section class="product-detail">
+        <div class="product-image">
+            <img src="assets/images/product1.jpg" alt="Product 1">
+        </div>
+        <div class="product-info">
+            <h2>Product 1</h2>
+            <p>$100</p>
+            <p>Description of the product goes here. Features, benefits, etc.</p>
+            <button>Add to Cart</button>
+        </div>
+    </section>
+
+    <footer>
+        <!-- Include Footer -->
+    </footer>
+
+    <script src="assets/js/script.js"></script>
+</body>
+</html>
